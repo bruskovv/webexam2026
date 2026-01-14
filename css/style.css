@@ -1,0 +1,195 @@
+body {
+    font-family: 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    line-height: 1.6;
+}
+
+main {
+    flex: 1;
+}
+
+.hero-section {
+    background: linear-gradient(145deg, #17a2b8 0%, #00d4aa 100%);
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section img {
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.notification-container {
+    position: fixed;
+    top: 90px;
+    right: 25px;
+    z-index: 9999;
+    max-width: 420px;
+}
+
+.notification {
+    margin-bottom: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    animation: fadeSlideIn 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+@keyframes fadeSlideIn {
+    from {
+        transform: translateX(450px) scale(0.9);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0) scale(1);
+        opacity: 1;
+    }
+}
+
+.card {
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 1px solid #dee2e6;
+    border-radius: 12px;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.course-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.course-card .card-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.course-card .btn {
+    margin-top: auto;
+    border-radius: 25px;
+}
+
+.table-hover tbody tr {
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.tutor-selected {
+    background-color: #cce7ff !important;
+    border-left: 4px solid #007bff;
+}
+
+.modal-backdrop {
+    z-index: 1040;
+}
+
+.modal {
+    z-index: 1050;
+}
+
+footer {
+    margin-top: auto;
+    padding: 2rem 0;
+}
+
+.badge {
+    font-size: 0.8em;
+    padding: 0.5em 1em;
+    border-radius: 20px;
+}
+
+@media (max-width: 768px) {
+    .notification-container {
+        left: 15px;
+        right: 15px;
+        top: 20px;
+        max-width: none;
+    }
+
+    .table-responsive {
+        font-size: 0.85rem;
+    }
+}
+
+.loading-spinner {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    border: 2px solid currentColor;
+    border-top-color: transparent;
+    border-radius: 50%;
+    animation: spin 1s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.form-check-input:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.price-breakdown {
+    font-size: 0.88em;
+    line-height: 1.5;
+}
+
+.price-breakdown .discount {
+    color: #20c997;
+    font-weight: 600;
+}
+
+.price-breakdown .surcharge {
+    color: #e74c3c;
+}
+
+#map {
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.ymaps-2-1-79-balloon__content {
+    font-family: 'Roboto', 'Helvetica Neue', Arial, sans-serif !important;
+}
+
+.ymaps-2-1-79-balloon__layout {
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+@media (max-width: 768px) {
+    #map {
+        height: 380px !important;
+    }
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #28a745, #20c997);
+    border: none;
+    border-radius: 25px;
+    padding: 0.75rem 1.5rem;
+}
+
+.btn-success:hover {
+    background: linear-gradient(135deg, #218838, #1ea085);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(40, 167, 69, 0.4);
+}
+
+.bg-success {
+    background: linear-gradient(135deg, #28a745, #20c997) !important;
+}
+
+.text-success {
+    color: #28a745 !important;
+    font-weight: 500;
+}
